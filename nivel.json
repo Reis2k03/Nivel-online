@@ -1,0 +1,50 @@
+{
+  "objetos": [
+    { "tipo": "bloco", "x": -10, "y": 0 },
+    { "tipo": "bloco", "x": -9, "y": 0 },
+    { "tipo": "bloco", "x": -8, "y": 0 },
+    { "tipo": "bloco", "x": -7, "y": 0 },
+    { "tipo": "bloco", "x": -6, "y": 0 },
+    { "tipo": "bloco", "x": -5, "y": 0 },
+    { "tipo": "bloco", "x": -4, "y": 0 },
+    { "tipo": "bloco", "x": -3, "y": 0 },
+    { "tipo": "bloco", "x": -2, "y": 0 },
+    { "tipo": "bloco", "x": -1, "y": 0 },
+    { "tipo": "bloco", "x": 0, "y": 0 },
+    { "tipo": "bloco", "x": 1, "y": 0 },
+    { "tipo": "bloco", "x": 2, "y": 0 },
+    { "tipo": "bloco", "x": 3, "y": 0 },
+    { "tipo": "bloco", "x": 4, "y": 0 },
+    { "tipo": "bloco", "x": 5, "y": 0 },
+    { "tipo": "bloco", "x": 6, "y": 0 },
+    { "tipo": "bloco", "x": 7, "y": 0 },
+    { "tipo": "bloco", "x": 8, "y": 0 },
+    { "tipo": "bloco", "x": 9, "y": 0 },
+    { "tipo": "bloco", "x": 10, "y": 0 },
+
+    { "tipo": "bloco", "x": -2, "y": 3 },
+    { "tipo": "bloco", "x": -1, "y": 3 },
+    { "tipo": "bloco", "x": 0, "y": 3 },
+    { "tipo": "bloco", "x": 1, "y": 3 },
+    { "tipo": "bloco", "x": 2, "y": 3 },
+    { "tipo": "bloco", "x": 3, "y": 3 },
+
+    { "tipo": "bloco", "x": -2, "y": 1 },
+    { "tipo": "bloco", "x": -2, "y": 2 },
+    { "tipo": "bloco", "x": 3, "y": 1 },
+    { "tipo": "bloco", "x": 3, "y": 2 },
+
+    { "tipo": "bloco", "x": 6, "y": 2 },
+    { "tipo": "bloco", "x": 7, "y": 3 },
+    { "tipo": "bloco", "x": 8, "y": 4 },
+
+    { "tipo": "bloco", "x": -6, "y": 2 },
+    { "tipo": "bloco", "x": -7, "y": 3 },
+
+    { "tipo": "moeda", "x": -1, "y": 4 },
+    { "tipo": "moeda", "x": 1, "y": 4 },
+    { "tipo": "moeda", "x": 0, "y": 5 },
+    { "tipo": "moeda", "x": 7, "y": 5 },
+    { "tipo": "moeda", "x": -7, "y": 5 }
+  ]
+}
